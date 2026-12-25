@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Decision picker</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Decision picker</h1>
+  <p class="lead">One option per line. It picks fairly at random.</p>
+  <label for="opts">Your options</label>
+  <textarea id="opts" rows="6">Ramen
+Chicken rice
+Pizza
+Salad</textarea>
+  <label class="row"><input type="checkbox" id="remove" style="width:auto;min-height:auto"> Remove the pick from the list afterwards</label>
+  <div class="row">
+    <button type="button" class="primary" id="pick">Pick one</button>
+    <button type="button" id="clear">Clear history</button>
+  </div>
+  <p class="big" id="result" aria-live="polite">&nbsp;</p>
+  <p id="status" class="status" role="status"></p>
+  <h2 style="font-size:1.1rem">Past picks</h2>
+  <ol id="history" class="hint"></ol>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
